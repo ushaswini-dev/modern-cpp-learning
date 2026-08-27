@@ -1,0 +1,28 @@
+#include <iostream>
+#include <string>
+
+int main()
+{
+    // Integer
+    int age = 30;
+
+    // Floating-point number
+    double temperature = 24.5;
+
+    // Character
+    char grade = 'A';
+
+    // Boolean
+    bool isLearningCpp = true;
+
+    // String
+    std::string name = "Usha";
+
+    std::cout << "Name: " << name << '\n';
+    std::cout << "Age: " << age << '\n';
+    std::cout << "Temperature: " << temperature << '\n';
+    std::cout << "Grade: " << grade << '\n';
+    std::cout << "Learning C++: " << isLearningCpp << '\n';
+
+    return 0;
+}
